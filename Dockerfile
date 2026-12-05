@@ -1,4 +1,4 @@
-FROM almalinux:minimal
+FROM almalinux:minimal@sha256:61a5d87b6ef31f1db8ac1a6f24fe99bc90e93ecc1234c56a61fc5caf980d8a3b
 
 ENV GO_VERSION=1.27.4
 ENV GOROOT=/usr/local/go
