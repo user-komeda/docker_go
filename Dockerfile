@@ -1,4 +1,4 @@
-FROM almalinux:minimal AS base
+FROM almalinux:minimal@sha256:61a5d87b6ef31f1db8ac1a6f24fe99bc90e93ecc1234c56a61fc5caf980d8a3b AS base
 
 ENV GO_VERSION=1.27.4
 
