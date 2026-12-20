@@ -1,6 +1,6 @@
 FROM almalinux:minimal AS base
 
-ENV GO_VERSION=1.27.4
+ENV GO_VERSION=1.27.5
 
 RUN microdnf update -y \
     && microdnf clean all
